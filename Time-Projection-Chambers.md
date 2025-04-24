@@ -22,6 +22,8 @@ Birks model
 
 ## In Liquid Argon (LAr)
 
+## Drift Simulation and Assumptions
+
 # Electrostatic Response
 
 # Electronics Response
