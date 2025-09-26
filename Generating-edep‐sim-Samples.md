@@ -20,6 +20,7 @@ materials (by referencing material definitions internal to G4, e.g. liquid argon
 ## Configuration
 This file specifies aspects of the modelling of the physical 
 ## MPV-MPR Generator
+Multi-Particle Vertex (MPV) and Multi-Particle Rain (MPR) are two custom generators implemented by the DeepLearn Physics Collaboration to facilitate training of machine learning models for LArTPC reconstruction independent of specific neutrino interaction models.
 ## Output Format
 ### How to Inspect `edep-sim` Output
 show root TBroswer method
