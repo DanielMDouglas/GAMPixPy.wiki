@@ -16,6 +16,10 @@ Because of its low-power, scalable design, this concept is being investigated as
 
 ## Wire TPC
 
+The traditional design for a time projection chamber uses a set of wire planes, typically with a single collection plane and two induction planes.  Each of these planes is made up of parallel wires with a given pitch (typically around 5mm), and the planes themselves are rotated such that the wires are offset by $60^\circ$ from one plane to another.  This gives each plane a slightly different projection of the 3D arrangment of drifting charge, and by combining the three measurements, a 3D image can be recovered.
+
 ## LArPix
+
+LArPix is a pixelated realization of the anode charge readout.  It was first implemented in the ArgonTube demonstrator at the University of Bern, and simplifies the wire plane design by using 2-dimensional segmentation of the anode in a single plane (i.e. pixelization).  The result is a simpler readout with less ambiguity in discerning the true 3D arrangement of charge in the TPC volume, since no tomographic reconstruction is required. 
 
 ## QPix
