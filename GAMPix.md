@@ -6,7 +6,7 @@ This page discusses the GAMPix charge readout design.  It will also briefly disc
 
 ## GammaTPC
 
-GammaTPC is a design for a space-based LArTPC, aimed at measuring MeV-scale gamma rays, a regime which is currently not well served by existing telescopes.
+GammaTPC is a design for a space-based LArTPC, aimed at measuring MeV-scale gamma rays, a regime which is currently not well served by existing telescopes.  Read more in [the paper](https://arxiv.org/abs/2502.14841).
 
 ## GAMPix for DUNE
 
