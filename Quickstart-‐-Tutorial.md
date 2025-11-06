@@ -6,11 +6,11 @@
 
 First, use `ssh` to connect your local machine to an `S3DF` login node
 
-For a user named `gampixer`, open a terminal (or your favorite `ssh` client a la `puTTY`) and connect to a login node:
+For a user named `gampixer`, open a terminal (or your favorite `ssh` client a la `PuTTY`) and connect to a login node:
 
 > `ssh gampixer@s3df.slac.stanford.edu`
 
-This places you on a login node.  These nodes can be used for some light computing tasks, file management, or text editing, but you should not launch demanding computing tasks on these nodes.  Instead, use [SLRUM](https://slurm.schedmd.com/overview.html) to request a compute node for some period of time.  First, we need to connect to a dispatch node.  These are named by group, so you may start by trying to use the `neutrino` group's nodes:
+This places you on a login node.  These nodes can be used for some light computing tasks, file management, or text editing, but you should not launch demanding computing tasks on these nodes.  Instead, use [SLURM](https://slurm.schedmd.com/overview.html) to request a compute node for some period of time.  First, we need to connect to a dispatch node.  These are named by group, so you may start by trying to use the `neutrino` group's nodes:
 
 > `ssh neutrino`
 
