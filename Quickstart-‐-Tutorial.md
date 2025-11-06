@@ -38,6 +38,8 @@ Where [image] points to the location on disk of a singularity image file.  One s
 
 ## Detector Simulation Using GamPIXpy
 
+`python batch_sim.py /sdf/data/neutrino/yuntse/lartpc_rd/gampix/g4/rad/fullgeoanatruth-vd-reduced_g4_00.h5  -o /sdf/data/neutrino/dougl215/gampixpy/rad/rad_fullgeoanatruth-vd-reduced_g4_00_2Mhz_full_timefix_blahblahblah.h5 -r ../gampixpy/readout_config/GAMPixD_vertex_tagging.yaml -d ./far_detector_vd.yaml -n 3`
+
 ## Analysis of Simulation Output
 
 ### Provided Tools
